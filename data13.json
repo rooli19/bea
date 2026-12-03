@@ -1,0 +1,404 @@
+[
+ {"q": "True or False: Each search engine uses its own technique to index Web sites.", "a": "True", "e": ""},
+ {"q": "True or False: Meta tags convey information about the document and are displayed when a Web page is viewed in a browser.", "a": "False", "e": ""},
+ {"q": "True or False: Meta tags do affect how the page is displayed.", "a": "False", "e": ""},
+ {"q": "True or False: Search engines use software programs to index sites.", "a": "True", "e": ""},
+ {"q": "True or False: Some search engines automatically include plurals; others do not.", "a": "True", "e": ""},
+ {"q": "True or False: The more terms you combine with AND, the more returns you will receive.", "a": "False", "e": ""},
+ {"q": "True or False: The two most common meta tags are description and keywords.", "a": "True", "e": ""},
+ {"q": "_______ describe the content of a Web page and are part of the document source code.", "a": "Meta tags", "e": ""},
+ {"q": "_______ logic consists of three logical operators: AND, NOT, and OR.", "a": "Boolean", "e": ""},
+ {"q": "_______ or results, are the number of returns or hyperlinked Web site addresses displayed based on your keyword(s).", "a": "Hits", "e": ""},
+ {"q": "A _______ (also called a search term) is a descriptive word within the Web document.", "a": "Keyword", "e": ""},
+ {"q": "A _______ search is made up of programmed queries or questions suggested by the search engine.", "a": "Related", "e": ""},
+ {"q": "A collection of organized information is a _______.", "a": "Database", "e": ""},
+ {"q": "A search engine is a _______ program that lets you search the Internet using keywords.", "a": "Software", "e": ""},
+ {"q": "Boolean logic consists of three logical operators. They are _______.", "a": "AND, OR, NOT", "e": ""},
+ {"q": "If you are interested in finding graphics, video clips, animation, and MP3 music files, a _______ search engine is an option to consider.", "a": "Multimedia", "e": ""},
+ {"q": "If you want to search for words that must appear next to each other, then _______ searching is your best choice.", "a": "Phrase", "e": ""},
+ {"q": "Practically all the major search engines and directories support search engine math where you use _______ to enter a formula to filter out unwanted listings.", "a": "Math symbols", "e": ""},
+ {"q": "Put a minus sign (-) before words that you do not want to display (also called a(n) _______ operator).", "a": "Exclusion", "e": ""},
+ {"q": "The site www.dogpile.com is a _______.", "a": "Meta-search engine", "e": ""},
+ {"q": "To use Google's built-in calculator function, enter the calculation in the _______, and then click the Google Search button.", "a": "Search box", "e": ""},
+ {"q": "When using an online search tool, such as Yahoo, you are searching and viewing data extracted from the Web. You are searching Yahoo's _______.", "a": "Database", "e": ""},
+ {"q": "With _______ searching, the search engine tries to determine what you mean and displays links to Web sites that relate to the keywords.", "a": "Concept", "e": ""},
+ {"q": "Google command used to show sites related to google.com (related search engines show up in the hits)", "a": "related:google.com", "e": ""},
+ {"q": "Google command used to show sites related to facebook.com (related social media sites show up in the hits)", "a": "related:facebook.com", "e": ""},
+ {"q": "Google command to look for PDF files on the topic dental braces", "a": "dental braces filetype:pdf", "e": ""},
+ {"q": "Google command to find biscuits that have chocolates in the recipe", "a": "biscuits +chocolates", "e": ""},
+ {"q": "Google command to find biscuits without chocolates in the recipe", "a": "biscuits -chocolates", "e": ""},
+ {"q": "Google command to get hits with exactly the string 'may the force be with you' (double quotes avoid hits for the individual words)", "a": "\"may the force be with you\"", "e": ""},
+ {"q": "Google command using an asterisk as a wildcard, so a hit may be 'may the fourth be with you'", "a": "\"may the * be with you\"", "e": ""},
+ {"q": "Google command to look for a coffee in your nearby area", "a": "coffee nearby", "e": ""},
+ {"q": "Steps to find a specific size of an image in Google (e.g., 'toothbrush for braces')", "a": "Type the search, right click on an image, choose Search Google for image, then choose All Sizes", "e": ""},
+ {"q": "Google command to look for 'augmented reality' only in the site theverge.com", "a": "augmented reality site:theverge.com", "e": ""},
+ {"q": "Google command to look for 'augmented reality' only in sites with .edu as the domain name", "a": "augmented reality site:.edu", "e": ""},
+ {"q": "Steps to search 'augmented reality' in .edu sites within a specific date range", "a": "Type augmented reality site:.edu, select Tools, look for Any Time, then choose custom date range", "e": ""},
+ {"q": "How to check the stock performance of Apple or Google in Google search", "a": "Type the stock performance query, then type appl or goog", "e": ""},
+ {"q": "Google command to look for a web site with the word Dentistry in the title", "a": "intitle: Dentistry", "e": ""},
+ {"q": "Google command to look for a web site with 'Dental Information Systems' in the title", "a": "allintitle: Dental Information Systems", "e": ""},
+ {"q": "How to access advanced search options from the Google home page", "a": "Settings -> Advanced Search", "e": ""},
+ {"q": "True or False: Digital single-lens reflex (DSLR) camera is the most ideally suited for practices that wish to use photography for documentation for lectures or publications.", "a": "True", "e": ""},
+ {"q": "This is used to retract the lips, labial, and buccal mucosa from the field of view.", "a": "Cheek retractor", "e": ""},
+ {"q": "This is invaluable when taking occlusal- and buccal-view images because the photographic angles do not typically allow for capturing these photos from a direct view.", "a": "Intraoral mirrors", "e": ""},
+ {"q": "True or False: A cheek retractor may be used to capture the smile of the patient.", "a": "False", "e": ""},
+ {"q": "True or False: Left buccal view of the teeth does not need at all a cheek retractor.", "a": "False", "e": ""},
+ {"q": "True or False: Intraoral mirror is needed for capturing the anterior teeth.", "a": "True", "e": "The earlier version of your notes says False; the later version says True."},
+ {"q": "The following are the advantages of using DSLR cameras EXCEPT for:", "a": "More convenient to carry than mobile phones", "e": ""},
+ {"q": "True or False: The wider the aperture, the shallower the depth of field.", "a": "True", "e": "The earlier version of your notes says False; the later version says True."},
+ {"q": "True or False: If your shutter speed is long, moving subjects in your photo will appear blurred along the direction of motion.", "a": "True", "e": ""},
+ {"q": "True or False: A good policy is to never alter images (other than brightness/contrast or cropping/rotating) in a way that may misrepresent reality or falsify results. Such misrepresentation would be considered unethical if not appropriately disclosed.", "a": "True", "e": ""},
+ {"q": "These are the major reasons why dental photography should be an essential part of one's practice EXCEPT:", "a": "Legal documentation", "e": ""},
+ {"q": "True or False: Dental photography becomes part of standard procedure hence there is no need to obtain written consent for photography.", "a": "False", "e": ""},
+ {"q": "True or False: Photographic consent can easily be added as part of the patient information documents that are completed during the new patient discharge process.", "a": "True", "e": ""},
+ {"q": "True or False: It is recommended to set the camera and lens in manual mode, as it gives full control of the following exposure features: aperture or f/stop, shutter speed, ISO, and magnification.", "a": "True", "e": ""},
+ {"q": "Some practitioners prefer to save the images in this image format, as the data is uncompressed and the digital equivalent of a negative produced by a 35 mm film camera.", "a": "RAW format", "e": ""},
+ {"q": "True or False: A DSLR camera system equipped with a macro lens 60 mm or lower and an external ring flash mounted in front of the lens is required for high quality intraoral macrophotography.", "a": "False", "e": ""},
+  {
+    "q": "A network is a group of ____ or more computers linked together.",
+    "a": "Two",
+    "e": "Your earlier Midterms quiz key says 5, but the lecture slide says two or more."
+  },
+  {
+    "q": "The transmission of data from one location to another.",
+    "a": "Data communications",
+    "e": ""
+  },
+  {
+    "q": "The five components of data communications.",
+    "a": "Sending device, signal conversion device, communication path, receiving device, and communications software",
+    "e": ""
+  },
+  {
+    "q": "Advantages of a network.",
+    "a": "Information sharing, hardware sharing, software sharing, and collaborative environment",
+    "e": ""
+  },
+  {
+    "q": "Disadvantages of a network.",
+    "a": "Vulnerable to malicious code, equipment problems, investment in hardware and software, and need for maintenance",
+    "e": ""
+  },
+  {
+    "q": "The two most common types of networks.",
+    "a": "Local area networks (LANs) and wide area networks (WANs)",
+    "e": ""
+  },
+  {
+    "q": "Connects personal computers, workstations, and other devices such as printers and scanners in a limited geographical area, such as an office building, a school or a home.",
+    "a": "Local area network (LAN)",
+    "e": ""
+  },
+  {
+    "q": "Each device on a network is called a ____.",
+    "a": "Node",
+    "e": ""
+  },
+  {
+    "q": "A network similar to a LAN but uses no physical wires.",
+    "a": "Wireless LAN (WLAN)",
+    "e": ""
+  },
+  {
+    "q": "Covers a large geographical area (a state, a country, or even the world).",
+    "a": "Wide area network (WAN)",
+    "e": ""
+  },
+  {
+    "q": "The largest WAN.",
+    "a": "The Internet",
+    "e": ""
+  },
+  {
+    "q": "Most WANs are two or more LANs connected by ____.",
+    "a": "Routers",
+    "e": ""
+  },
+  {
+    "q": "A WAN variation designed for the exclusive use of people within an organization.",
+    "a": "Intranet",
+    "e": ""
+  },
+  {
+    "q": "A WAN variation that allows specified users outside the organization to access internal information systems.",
+    "a": "Extranet",
+    "e": ""
+  },
+  {
+    "q": "Connects users in a geographic area bigger than a LAN but smaller than a WAN.",
+    "a": "Metropolitan area network (MAN)",
+    "e": ""
+  },
+  {
+    "q": "Connects personal digital devices within a range of about ____.",
+    "a": "30 feet (Personal area network, PAN)",
+    "e": ""
+  },
+  {
+    "q": "A network contained within a user's home.",
+    "a": "Home area network (HAN)",
+    "e": ""
+  },
+  {
+    "q": "A collection of LANs within a limited geographical space, such as a university campus.",
+    "a": "Campus area network (CAN)",
+    "e": ""
+  },
+  {
+    "q": "The two popular LAN architectures.",
+    "a": "Client/server and peer-to-peer",
+    "e": ""
+  },
+  {
+    "q": "In a client/server network, one or more computers act as a ____.",
+    "a": "Server",
+    "e": ""
+  },
+  {
+    "q": "In a client/server network, all other computers on the network are called ____.",
+    "a": "Clients",
+    "e": ""
+  },
+  {
+    "q": "Where are the network operating system software and software applications stored in a client/server network?",
+    "a": "On the server",
+    "e": ""
+  },
+  {
+    "q": "In this network, all computers are equals.",
+    "a": "Peer-to-peer network",
+    "e": ""
+  },
+  {
+    "q": "Internet peer-to-peer (P2P): users connect ____ over the Internet.",
+    "a": "Directly to each other",
+    "e": ""
+  },
+  {
+    "q": "These facilitate the transmitting and receiving of data.",
+    "a": "Communications devices",
+    "e": ""
+  },
+  {
+    "q": "Enables data transmission over analog telephone lines.",
+    "a": "Dial-up modem",
+    "e": ""
+  },
+  {
+    "q": "These modems allow digital transmission over telephone copper wires.",
+    "a": "DSL and ISDN modems",
+    "e": ""
+  },
+  {
+    "q": "This modem uses coaxial cable to send and receive data (cable TVs).",
+    "a": "Cable modem",
+    "e": ""
+  },
+  {
+    "q": "Many mobile devices, such as a PDA, contain this type of modem.",
+    "a": "Wireless modem",
+    "e": ""
+  },
+  {
+    "q": "Each computer on a network must have this; it enables and controls the sending and receiving of data between the computers in the network.",
+    "a": "Network interface card (NIC)",
+    "e": ""
+  },
+  {
+    "q": "Software and hardware linking two different types of networks that use different protocols.",
+    "a": "Gateway",
+    "e": ""
+  },
+  {
+    "q": "A device that connects wireless communications devices together to create a wireless network; it plugs into a hub or switch and joins the unwired network to the wired network.",
+    "a": "Wireless access point (WAP)",
+    "e": ""
+  },
+  {
+    "q": "An intelligent device that directs network traffic.",
+    "a": "Router",
+    "e": ""
+  },
+  {
+    "q": "A place of convergence where data arrives from one or more directions and is forwarded in one or more other directions.",
+    "a": "Hub",
+    "e": ""
+  },
+  {
+    "q": "The link that allows data to be transferred from one computer to another.",
+    "a": "Communications channel",
+    "e": ""
+  },
+  {
+    "q": "The transmission capacity of a communications channel.",
+    "a": "Bandwidth",
+    "e": ""
+  },
+  {
+    "q": "High bandwidth media such as cable, fiber, and DSL are generally referred to as ____.",
+    "a": "Broadband",
+    "e": ""
+  },
+  {
+    "q": "A standard telephone line is referred to as ____.",
+    "a": "Baseband",
+    "e": ""
+  },
+  {
+    "q": "True or False: A standard telephone line is a broadband medium.",
+    "a": "False",
+    "e": "It is baseband."
+  },
+  {
+    "q": "In a communications channel, a communications device such as a ____ converts the signal to a form that transmits over a standard dial-up telephone line or a dedicated line.",
+    "a": "Modem",
+    "e": ""
+  },
+  {
+    "q": "In a communications channel, a ____ located at the telephone establishes a link between the sender and receiver.",
+    "a": "Switch",
+    "e": ""
+  },
+  {
+    "q": "To send data through the channel requires some type of transmission media. The two kinds are ____.",
+    "a": "Physical or wireless",
+    "e": ""
+  },
+  {
+    "q": "Used in telephone systems; two wires, one carries the signal and the other absorbs signal interference.",
+    "a": "Twisted-pair cable",
+    "e": ""
+  },
+  {
+    "q": "Used for cable television; heavily shielded and less prone to interference than twisted-pair cable.",
+    "a": "Coaxial cable",
+    "e": ""
+  },
+  {
+    "q": "Made from thin, flexible glass tubing; higher bandwidth than metal wires and less susceptible to interference.",
+    "a": "Fiber-optic cable",
+    "e": ""
+  },
+  {
+    "q": "True or False: Coaxial cable is more prone to interference than twisted-pair cable.",
+    "a": "False",
+    "e": "Coaxial is heavily shielded and less prone to interference."
+  },
+  {
+    "q": "Signals are sent as electromagnetic waves in straight lines (line of sight) between stations that must be positioned every ____.",
+    "a": "30 miles (microwave)",
+    "e": ""
+  },
+  {
+    "q": "Placed in orbit and maintain a constant position above one point of the Earth's surface, about ____ above the surface.",
+    "a": "22,300 miles (communication satellites)",
+    "e": "The slide prints feet, but the correct unit is miles."
+  },
+  {
+    "q": "Sends signals using infrared light waves.",
+    "a": "IrDA (infrared)",
+    "e": ""
+  },
+  {
+    "q": "Uses radio waves to connect mobile devices such as cell phones, PDAs, and notebook computers within ____ of each other.",
+    "a": "30 feet (Bluetooth)",
+    "e": ""
+  },
+  {
+    "q": "Identifies any network based on the 802.11 family of standards governing wireless transmissions.",
+    "a": "Wi-Fi (wireless fidelity)",
+    "e": ""
+  },
+  {
+    "q": "Specifies how users access information instantly through mobile devices such as smartphones and pagers.",
+    "a": "WAP (Wireless Application Protocol)",
+    "e": "Do not confuse with WAP as a device (Wireless Access Point)."
+  },
+  {
+    "q": "Network configurations are referred to as ____.",
+    "a": "Topologies",
+    "e": ""
+  },
+  {
+    "q": "All devices are connected to and share a master cable called the bus or backbone; there is no single host computer and data can be transmitted in both directions.",
+    "a": "Bus topology",
+    "e": ""
+  },
+  {
+    "q": "True or False: In a bus topology, a single host computer controls all data transmission.",
+    "a": "False",
+    "e": "There is no single host computer."
+  },
+  {
+    "q": "Devices are connected in a circle; data travels from device to device around the ring.",
+    "a": "Ring topology",
+    "e": ""
+  },
+  {
+    "q": "All devices are connected to a central hub or computer; all data transferred from one computer to another must pass through the hub.",
+    "a": "Star topology",
+    "e": ""
+  },
+  {
+    "q": "An agreed-upon set of rules and procedures for transmitting data between two or more devices.",
+    "a": "Protocol",
+    "e": ""
+  },
+  {
+    "q": "Protocol based on the bus topology, but can work with the star topology as well; 10 Mbps.",
+    "a": "Ethernet",
+    "e": ""
+  },
+  {
+    "q": "Protocol in which all computers are arranged in a circle and a special signal travels around the ring.",
+    "a": "Token ring",
+    "e": ""
+  },
+  {
+    "q": "The special signal that travels around the ring in a token ring network.",
+    "a": "Token",
+    "e": ""
+  },
+  {
+    "q": "The major protocol on the Internet.",
+    "a": "TCP/IP (Transmission Control Protocol/Internet Protocol)",
+    "e": ""
+  },
+  {
+    "q": "Features provided by network operating systems.",
+    "a": "Administration, file management, print, communications and security",
+    "e": ""
+  },
+  {
+    "q": "The two types of operating systems necessary in computer networking.",
+    "a": "Desktop operating system (such as Windows or Mac OS) and network operating system",
+    "e": ""
+  },
+  {
+    "q": "True or False: Some desktop operating systems have built-in networking functions.",
+    "a": "True",
+    "e": ""
+  },
+  {
+    "q": "True or False: A MAN covers a smaller area than a LAN.",
+    "a": "False",
+    "e": "A MAN is bigger than a LAN but smaller than a WAN."
+  },
+  {
+    "q": "True or False: The Internet is the largest WAN.",
+    "a": "True",
+    "e": ""
+  },
+  {
+    "q": "True or False: The Ethernet protocol is one of the most popular LAN protocols, and token ring is the second most widely used.",
+    "a": "True",
+    "e": ""
+  },
+  {
+    "q": "True or False: TCP/IP is a protocol used by both LANs and WANs to connect to the Internet.",
+    "a": "True",
+    "e": ""
+  }
+
+
+]
